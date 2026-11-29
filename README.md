@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Nikita
 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
 ### 📊 GitHub Statistics
 
 <p align="center">
