@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nikita
 
-### Backend Software Engineer
+### Java Engineer
 ---
 
 ### 📊 GitHub Statistics
