@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Nikita
 
-### 📊 GitHub Statistics
-
 ### My current stack:
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -11,7 +9,7 @@
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 
-
+### 📊 GitHub Statistics
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=NikitaMarakushev&theme=github-dark-blue&hide_border=true" />
 </p>
