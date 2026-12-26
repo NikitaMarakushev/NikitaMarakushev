@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-I'm Niktia, Software Engineer.
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NikitaMarakushev&theme=solarized_dark)
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;">
