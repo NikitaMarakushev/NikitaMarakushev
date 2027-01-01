@@ -1,4 +1,9 @@
 ## Hi there 👋
+I'm Nikita, Software Engineer
+
+Current stack: C. C++, Golang, SQL
+
+Work with Backend, System Programming, Embedded
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NikitaMarakushev&theme=solarized_dark)
 
